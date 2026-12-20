@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.33",
-  "fileName": "LGD-HUNG-v1.0.33.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.33/LGD-HUNG-v1.0.33.apk",
-  "sha256": "b1680744ed99cd77ab2f0b72cf95b86e5193bff8af0706a37f575d2f325b8bc2",
-  "sizeBytes": 10640296,
-  "changelog": "• feat(safety): add safety history and recovery snapshot management\n• Build tự động #33",
+  "versionCode": 34,
+  "versionName": "1.0.34",
+  "fileName": "LGD-HUNG-v1.0.34.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.34/LGD-HUNG-v1.0.34.apk",
+  "sha256": "ba201b2ccb5b7e8230256f1250e484c2cc703d5fe51fcbe602f7e22ee21345bf",
+  "sizeBytes": 10640635,
+  "changelog": "• fix: prevent unwanted horizontal scrolling and overflow issues\n• Build tự động #34",
   "forceUpdate": false,
-  "publishedAt": "2026-12-20T13:13:59.363Z"
+  "publishedAt": "2026-12-20T13:25:23.258Z"
 }
