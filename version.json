@@ -1,11 +1,11 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.35",
-  "fileName": "LGD-HUNG-v1.0.35.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.35/LGD-HUNG-v1.0.35.apk",
-  "sha256": "66903bdf55dbec47526ad47753a502232beeca9dd1ec6e10ceaa91bef9900b36",
-  "sizeBytes": 10642260,
-  "changelog": "• feat(ai): add subject rename command detection and preview diffs\n• Build tự động #35",
+  "versionCode": 36,
+  "versionName": "1.0.36",
+  "fileName": "LGD-HUNG-v1.0.36.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.36/LGD-HUNG-v1.0.36.apk",
+  "sha256": "0569e5cffc1720f1b163a3d6d13d37483d9624cb93fd5595f906e070ef3f8adb",
+  "sizeBytes": 10652595,
+  "changelog": "• refactor: rename application from LGD HUNG to LGD\n• Build tự động #36",
   "forceUpdate": false,
-  "publishedAt": "2026-12-20T15:27:09.275Z"
+  "publishedAt": "2026-12-20T15:30:37.214Z"
 }
