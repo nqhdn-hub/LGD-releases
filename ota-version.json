@@ -4,5 +4,6 @@
   "checksum": "5674942ce9a78a9578341d2f35c3ce7015bbc8273f38f740a4b37c95ab0ab23c",
   "notes": "feat(ota): add SHA-256 checksum verification for OTA updates",
   "commitSha": "3c2113a74f4b0565e05363cfd182a8ea114b01f1",
-  "publishedAt": "2026-12-21T09:19:54.195Z"
+  "publishedAt": "2026-12-21T09:19:54.195Z",
+  "minApkVersionCode": 50
 }
