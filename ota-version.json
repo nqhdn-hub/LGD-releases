@@ -1,9 +1,9 @@
 {
-  "version": "0.0.0+20261221124759",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221124759/dist.zip",
-  "checksum": "e7adc16578a84c7d62fd2bdf6756e06e7dc5f20bb5c36a5359227b2c6adca457",
-  "notes": "feat(components): add fullScreenMobile and appThemed options to BottomSheet",
-  "commitSha": "985941c8393e9cfb0c80cf0fbac4d8d03c5a3769",
-  "publishedAt": "2026-12-21T12:47:59.226Z",
+  "version": "0.0.0+20261221130514",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221130514/dist.zip",
+  "checksum": "f3c159c0ce6154c66e95be0c9e6e9f163b832a544e5f4e139e759218d213b2c9",
+  "notes": "fix(ai): fix subject code extraction for rename commands",
+  "commitSha": "684716a9b5e7a7363d5b99d7a69acb97e0bf0b3e",
+  "publishedAt": "2026-12-21T13:05:14.726Z",
   "minApkVersionCode": 50
 }
