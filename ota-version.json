@@ -1,9 +1,9 @@
 {
-  "version": "0.0.0+20261221130514",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221130514/dist.zip",
-  "checksum": "f3c159c0ce6154c66e95be0c9e6e9f163b832a544e5f4e139e759218d213b2c9",
-  "notes": "fix(ai): fix subject code extraction for rename commands",
-  "commitSha": "684716a9b5e7a7363d5b99d7a69acb97e0bf0b3e",
-  "publishedAt": "2026-12-21T13:05:14.726Z",
+  "version": "0.0.0+20261221144007",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221144007/dist.zip",
+  "checksum": "3469a309ee4bc78b4d8bf91ab26cf33c4b1049d15eefdc0a680bf185ffe9db30",
+  "notes": "refactor: update subject management and notification settings",
+  "commitSha": "5fc6f74d95b87f8698418db039fc4ad56462e152",
+  "publishedAt": "2026-12-21T14:40:07.744Z",
   "minApkVersionCode": 50
 }
