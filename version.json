@@ -1,11 +1,11 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.42",
-  "fileName": "LGD-HUNG-v1.0.42.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.42/LGD-HUNG-v1.0.42.apk",
-  "sha256": "dec73ed398f7fac6b4ed5b9e85fad59b87afd199c66cf53393a03d3a884cb4d3",
-  "sizeBytes": 10660438,
-  "changelog": "• feat(drive): improve Google Drive sync error handling and OAuth configuration\n• Build tự động #42",
+  "versionCode": 45,
+  "versionName": "1.0.45",
+  "fileName": "LGD-HUNG-v1.0.45.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.45/LGD-HUNG-v1.0.45.apk",
+  "sha256": "b25968fb487e10bdc979dc74209675941f1e0100c8bb251b0c75b3720ba3b6bd",
+  "sizeBytes": 12272509,
+  "changelog": "• feat(android): bump minSdkVersion to 23\n• Build tự động #45",
   "forceUpdate": false,
-  "publishedAt": "2026-12-21T05:24:01.273Z"
+  "publishedAt": "2026-12-21T07:38:28.198Z"
 }
