@@ -1,9 +1,9 @@
 {
-  "version": "0.0.0+20261221104903",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221104903/dist.zip",
-  "checksum": "af359232cb3cfa31de175a8eceac22e0ce0dfc0bf00ae89ce07aaa40ef980cfd",
-  "notes": "fix(ui): adjust column widths and padding in SessionTable",
-  "commitSha": "e00aa8639d031b977ff831632158d28b4253c8d7",
-  "publishedAt": "2026-12-21T10:49:03.847Z",
+  "version": "0.0.0+20261221124759",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221124759/dist.zip",
+  "checksum": "e7adc16578a84c7d62fd2bdf6756e06e7dc5f20bb5c36a5359227b2c6adca457",
+  "notes": "feat(components): add fullScreenMobile and appThemed options to BottomSheet",
+  "commitSha": "985941c8393e9cfb0c80cf0fbac4d8d03c5a3769",
+  "publishedAt": "2026-12-21T12:47:59.226Z",
   "minApkVersionCode": 50
 }
