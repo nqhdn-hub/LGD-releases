@@ -1,9 +1,9 @@
 {
-  "version": "0.0.0+20261221091954",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221091954/dist.zip",
-  "checksum": "5674942ce9a78a9578341d2f35c3ce7015bbc8273f38f740a4b37c95ab0ab23c",
-  "notes": "feat(ota): add SHA-256 checksum verification for OTA updates",
-  "commitSha": "3c2113a74f4b0565e05363cfd182a8ea114b01f1",
-  "publishedAt": "2026-12-21T09:19:54.195Z",
+  "version": "0.0.0+20261221104903",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221104903/dist.zip",
+  "checksum": "af359232cb3cfa31de175a8eceac22e0ce0dfc0bf00ae89ce07aaa40ef980cfd",
+  "notes": "fix(ui): adjust column widths and padding in SessionTable",
+  "commitSha": "e00aa8639d031b977ff831632158d28b4253c8d7",
+  "publishedAt": "2026-12-21T10:49:03.847Z",
   "minApkVersionCode": 50
 }
