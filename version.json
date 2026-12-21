@@ -1,11 +1,11 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0.39",
-  "fileName": "LGD-HUNG-v1.0.39.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.39/LGD-HUNG-v1.0.39.apk",
-  "sha256": "ab013e7e258c8a12f7bfe0cfaab29d34f5d97bae672bd2a4bf188de19ad28906",
-  "sizeBytes": 10656520,
-  "changelog": "• feat: enhance smart search and query matching across UI and AI features\n• Build tự động #39",
+  "versionCode": 40,
+  "versionName": "1.0.40",
+  "fileName": "LGD-HUNG-v1.0.40.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.40/LGD-HUNG-v1.0.40.apk",
+  "sha256": "4004d1c0b65138a7ee499483ed020311bc49420cb52d42c70a2f5c44bf8bbaec",
+  "sizeBytes": 10658033,
+  "changelog": "• feat(ai): improve subject parsing for explicit codes and periods\n• Build tự động #40",
   "forceUpdate": false,
-  "publishedAt": "2026-12-21T03:10:38.258Z"
+  "publishedAt": "2026-12-21T03:54:23.794Z"
 }
