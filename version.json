@@ -1,11 +1,11 @@
 {
-  "versionCode": 46,
-  "versionName": "1.0.46",
-  "fileName": "LGD-HUNG-v1.0.46.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.46/LGD-HUNG-v1.0.46.apk",
-  "sha256": "460254f44520e4f845acdcd0664abea7f1acab39bc0a92cd6543cb9217fface9",
-  "sizeBytes": 12272580,
-  "changelog": "• feat(ci/ota): optimize workflows and migrate OTA manifest source\n• Build tự động #46",
+  "versionCode": 47,
+  "versionName": "1.0.47",
+  "fileName": "LGD-HUNG-v1.0.47.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.47/LGD-HUNG-v1.0.47.apk",
+  "sha256": "e4913a046682a9372e3ee7a39983318112dff908658317427b0263c7a2c1fc2e",
+  "sizeBytes": 12273238,
+  "changelog": "• feat(ota): add minimum APK version requirement checks for OTA updates\n• Build tự động #47",
   "forceUpdate": false,
-  "publishedAt": "2026-12-21T07:58:39.747Z"
+  "publishedAt": "2026-12-21T08:34:06.589Z"
 }
