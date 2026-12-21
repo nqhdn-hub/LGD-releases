@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.47",
-  "fileName": "LGD-HUNG-v1.0.47.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.47/LGD-HUNG-v1.0.47.apk",
-  "sha256": "e4913a046682a9372e3ee7a39983318112dff908658317427b0263c7a2c1fc2e",
-  "sizeBytes": 12273238,
-  "changelog": "• feat(ota): add minimum APK version requirement checks for OTA updates\n• Build tự động #47",
+  "versionCode": 50,
+  "versionName": "1.0.50",
+  "fileName": "LGD-HUNG-v1.0.50.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.0.50/LGD-HUNG-v1.0.50.apk",
+  "sha256": "9db410b645196ccc58c7a67d271e2f0e8dcde708c8607d878d200b54ad6e83d1",
+  "sizeBytes": 12813312,
+  "changelog": "• Cải thiện hiệu năng và sửa lỗi (build #50)",
   "forceUpdate": false,
-  "publishedAt": "2026-12-21T08:34:06.589Z"
+  "publishedAt": "2026-12-21T09:27:30.156Z"
 }
