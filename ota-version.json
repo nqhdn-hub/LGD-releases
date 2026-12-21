@@ -1,7 +1,8 @@
 {
-  "version": "0.0.0+20261221090202",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221090202/dist.zip",
-  "notes": "feat(ai-assistant): support custom window size and resizing for floating panel",
-  "commitSha": "ef4fae42e014ebf7e0be951e87f714b21e4613a5",
-  "publishedAt": "2026-12-21T09:02:02.051Z"
+  "version": "0.0.0+20261221091954",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221091954/dist.zip",
+  "checksum": "5674942ce9a78a9578341d2f35c3ce7015bbc8273f38f740a4b37c95ab0ab23c",
+  "notes": "feat(ota): add SHA-256 checksum verification for OTA updates",
+  "commitSha": "3c2113a74f4b0565e05363cfd182a8ea114b01f1",
+  "publishedAt": "2026-12-21T09:19:54.195Z"
 }
