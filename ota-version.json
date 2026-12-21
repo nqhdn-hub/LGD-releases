@@ -1,9 +1,9 @@
 {
-  "version": "0.0.0+20261221150247",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221150247/dist.zip",
-  "checksum": "6a23e43c7af6b66d3c7b7c60f63479d1b7dc9f329eb984e83fbd08db168e2bf3",
-  "notes": "refactor(ui): update UI components to use glassmorphism styling classes",
-  "commitSha": "b9c71d65946961d145e6aa1d56b768db9b4226b3",
-  "publishedAt": "2026-12-21T15:02:47.796Z",
+  "version": "1.1.1+20261221164145",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221164145/dist.zip",
+  "checksum": "82d76bc7fb3dc64d9dab726b17c4f70562c4372f730369082625dd80496600ee",
+  "notes": "refactor(settings): switch to single-expanded section mode",
+  "commitSha": "25af00de3f595a34c4034a71688b36a68682586d",
+  "publishedAt": "2026-12-21T16:41:45.702Z",
   "minApkVersionCode": 56
 }
