@@ -1,0 +1,7 @@
+{
+  "version": "0.0.0+20261221075622",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221075622/dist.zip",
+  "notes": "feat(ci/ota): optimize workflows and migrate OTA manifest source",
+  "commitSha": "0b1a65e589f809bb7c9548691355113ca1564ab2",
+  "publishedAt": "2026-12-21T07:56:22.362Z"
+}
