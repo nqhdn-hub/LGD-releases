@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261222154752",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261222154752/dist.zip",
-  "checksum": "2cf4a52c5d2115710f98fe2a22b792649a85bf381cf06c9bd5906da08a263cb4",
-  "notes": "feat(theme): add support for new UI themes and advanced course options",
-  "commitSha": "cd64867945ede060707287bb0cd8f32967c39c86",
-  "publishedAt": "2026-12-22T15:47:52.908Z",
+  "version": "1.1.1+20261222160207",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261222160207/dist.zip",
+  "checksum": "e54a1b79c862159f3e11840d470ecae6a05d816c8745be78201164a357513b1d",
+  "notes": "refactor: remove Material You theme from application",
+  "commitSha": "fb573dcab5e2844c09fd69638444729207a5ed04",
+  "publishedAt": "2026-12-22T16:02:07.954Z",
   "minApkVersionCode": 62
 }
