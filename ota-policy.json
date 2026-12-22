@@ -1,6 +1,6 @@
 {
-  "minApkVersionCode": 56,
+  "minApkVersionCode": 62,
   "minApkVersionName": "1.1.1",
-  "updatedAt": "2026-12-21T16:13:15.726Z",
-  "reason": "Runtime native/APK files changed: android/app/build.gradle"
+  "updatedAt": "2026-12-22T09:19:26.934Z",
+  "reason": "Runtime native/APK files changed: android/app/src/main/AndroidManifest.xml, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_181944_Brave_6b347cf2.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_182541_Brave_3fb3a956.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_183624_LGD_bb99cbc6.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_185615_LGD_0d2b6697.jpg"
 }
