@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261222132215",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261222132215/dist.zip",
-  "checksum": "0c7c643eb94cc3347719b232f7c189773f2a36b9693f44eb0c6e2b348f179d63",
-  "notes": "feat(courses): add student count support for courses",
-  "commitSha": "c0358610949ce369b9e63023e448d9bfcbba7e63",
-  "publishedAt": "2026-12-22T13:22:15.068Z",
+  "version": "1.1.1+20261222154752",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261222154752/dist.zip",
+  "checksum": "2cf4a52c5d2115710f98fe2a22b792649a85bf381cf06c9bd5906da08a263cb4",
+  "notes": "feat(theme): add support for new UI themes and advanced course options",
+  "commitSha": "cd64867945ede060707287bb0cd8f32967c39c86",
+  "publishedAt": "2026-12-22T15:47:52.908Z",
   "minApkVersionCode": 62
 }
