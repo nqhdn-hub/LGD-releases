@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261222033651",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261222033651/dist.zip",
-  "checksum": "49a005a5c91dd6e3576937a9ba7e3dc84977bbb2adfd93616c0489cb6a059408",
-  "notes": "fix(stats): improve responsive table layout and column widths",
-  "commitSha": "9d7db98b521dc599f9da267ff59f736747dce6ce",
-  "publishedAt": "2026-12-22T03:36:51.674Z",
+  "version": "1.1.1+20261222100445",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261222100445/dist.zip",
+  "checksum": "ae76ddaeace4cb53d7b81789c54f8224dc12057d0cc7b1c46ef9e587c0f29a0c",
+  "notes": "feat: add theory and practice period split support for subjects",
+  "commitSha": "31f91a472f81418cc45f1718e47cc41ce261138b",
+  "publishedAt": "2026-12-22T10:04:45.685Z",
   "minApkVersionCode": 62
 }
