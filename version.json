@@ -1,11 +1,11 @@
 {
-  "versionCode": 56,
+  "versionCode": 62,
   "versionName": "1.1.1",
   "fileName": "LGD-HUNG-v1.1.1.apk",
   "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.1.1/LGD-HUNG-v1.1.1.apk",
-  "sha256": "4f9948f71622bf5c9908abdde1746e3366d7c016c5b93ae88e8b33c74e798b6c",
-  "sizeBytes": 14369630,
-  "changelog": "• feat: update app version to 1.1.1 and refine UI components\n• Build tự động #56",
+  "sha256": "5cb3362fec0d38978a31c3d723cf96a1456e7720e536feda4dd93df1bb5a7e8e",
+  "sizeBytes": 14892451,
+  "changelog": "• chore: update Android permissions, build workflow, and app dependencies\n• Build tự động #62",
   "forceUpdate": false,
-  "publishedAt": "2026-12-21T16:13:11.133Z"
+  "publishedAt": "2026-12-22T09:19:22.288Z"
 }
