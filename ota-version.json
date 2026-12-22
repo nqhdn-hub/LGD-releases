@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261221234149",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261221234149/dist.zip",
-  "checksum": "1bb76b80b2763c159d0aa10690db2838a24fc8d79d11399be950a66774ca99cd",
-  "notes": "refactor: update layout styling and bottom padding across tabs",
-  "commitSha": "9b6df62ca7b1b92e33b491f0629caa0d854be229",
-  "publishedAt": "2026-12-21T23:41:49.358Z",
+  "version": "1.1.1+20261222013319",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261222013319/dist.zip",
+  "checksum": "4415839f8d761022cc2db40f388dd141ab496a532decbac797881887e92d4752",
+  "notes": "feat(ui): optimize large screen layout and lock screen clock",
+  "commitSha": "1098f0f74e4975627d7cd30b0e4d9e27c9370e23",
+  "publishedAt": "2026-12-22T01:33:19.920Z",
   "minApkVersionCode": 56
 }
