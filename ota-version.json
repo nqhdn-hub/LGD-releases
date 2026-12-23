@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261223041507",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223041507/dist.zip",
-  "checksum": "649c6a86ac270af0bb3a8a9ab321a3a068e1488021c52418532e20ed810be027",
-  "notes": "feat: improve school color readability in dark mode",
-  "commitSha": "657ddc5cd73bc550a3f77a3eb31dde9f37c9f900",
-  "publishedAt": "2026-12-23T04:15:07.789Z",
+  "version": "1.1.1+20261223052335",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223052335/dist.zip",
+  "checksum": "7550fb713aeff07c03d2a6f512b94c7558b9a89e568f27f5dc398b03d9fae205",
+  "notes": "feat(settings): add detail modal handling and refactor theme settings UI",
+  "commitSha": "405ae7e0c80ac9f1c880a7afb84daa98b0f24250",
+  "publishedAt": "2026-12-23T05:23:35.043Z",
   "minApkVersionCode": 62
 }
