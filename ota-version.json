@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261223061437",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223061437/dist.zip",
-  "checksum": "827d3aeb2740d686032771c18ac4f96275354b57a1a2db7031aa029a549517c6",
-  "notes": "fix(ui): improve update modal portal rendering and dialog states",
-  "commitSha": "a029ef605fae7f0aae49470af1fb10924ad9d404",
-  "publishedAt": "2026-12-23T06:14:37.018Z",
+  "version": "1.1.1+20261223075800",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223075800/dist.zip",
+  "checksum": "7dff02c5bf0c91bbb5b312b641340b9a212c61f0be01f7504aa20b59ece11dbb",
+  "notes": "refactor: update UI icons, themes, and assets",
+  "commitSha": "89ca63c485cfea651ec0e95661705b86e7cf4e8b",
+  "publishedAt": "2026-12-23T07:58:00.390Z",
   "minApkVersionCode": 62
 }
