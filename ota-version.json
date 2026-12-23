@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261223054637",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223054637/dist.zip",
-  "checksum": "4b89050d38dc2de5b90c392f2552363480fd10a83adef1c9cd92f897e902b696",
-  "notes": "feat(schedule): enhance course form, academic picker, and time management",
-  "commitSha": "bc51c825f45bc168eb00804ae37bccda5c4981a7",
-  "publishedAt": "2026-12-23T05:46:37.715Z",
+  "version": "1.1.1+20261223061437",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223061437/dist.zip",
+  "checksum": "827d3aeb2740d686032771c18ac4f96275354b57a1a2db7031aa029a549517c6",
+  "notes": "fix(ui): improve update modal portal rendering and dialog states",
+  "commitSha": "a029ef605fae7f0aae49470af1fb10924ad9d404",
+  "publishedAt": "2026-12-23T06:14:37.018Z",
   "minApkVersionCode": 62
 }
