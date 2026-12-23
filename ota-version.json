@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261223075800",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223075800/dist.zip",
-  "checksum": "7dff02c5bf0c91bbb5b312b641340b9a212c61f0be01f7504aa20b59ece11dbb",
-  "notes": "refactor: update UI icons, themes, and assets",
-  "commitSha": "89ca63c485cfea651ec0e95661705b86e7cf4e8b",
-  "publishedAt": "2026-12-23T07:58:00.390Z",
+  "version": "1.1.1+20261223081807",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223081807/dist.zip",
+  "checksum": "b9aced4b6b8092cbc5e4396c8a1ea79d0e213487cd51a90ed51b616f8038d745",
+  "notes": "fix(ui): convert OTA update banner to modal dialog",
+  "commitSha": "e7f1ef064e6e686c00f7172db1a0fb72232c043c",
+  "publishedAt": "2026-12-23T08:18:07.323Z",
   "minApkVersionCode": 62
 }
