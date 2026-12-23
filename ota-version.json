@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261223092839",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223092839/dist.zip",
-  "checksum": "ee9826265a3cf9fb091f5750a8d32dc5d608e08c767bec5a318251ffff6e2588",
-  "notes": "refactor(ui): update dark mode shift colors and flat theme rules",
-  "commitSha": "8568064d14cad36017e081d0109f593b588d8f0d",
-  "publishedAt": "2026-12-23T09:28:39.778Z",
+  "version": "1.1.1+20261223095242",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223095242/dist.zip",
+  "checksum": "7fc5ec4b1814f8aa2ffabdc4cd4bf0e9b080318dab6c905b197a52972b07958d",
+  "notes": "feat: enhance layout responsiveness and bottom sheet styling",
+  "commitSha": "58f4e2b7da7b5df0ff37a8b33971d62920e48f1e",
+  "publishedAt": "2026-12-23T09:52:42.762Z",
   "minApkVersionCode": 62
 }
