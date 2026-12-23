@@ -1,11 +1,11 @@
 {
-  "versionCode": 78,
-  "versionName": "1.1.1",
-  "fileName": "LGD-HUNG-v1.1.1.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.1.1/LGD-HUNG-v1.1.1.apk",
-  "sha256": "b57edaea94c67e74d4c4800b999e10c109631dc2bf9a4fb82fcc080388103978",
-  "sizeBytes": 12072882,
-  "changelog": "• refactor: remove unused dependencies, imports, and styles\n• Build tự động #78",
+  "versionCode": 80,
+  "versionName": "1.2.1",
+  "fileName": "LGD-HUNG-v1.2.1.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.2.1/LGD-HUNG-v1.2.1.apk",
+  "sha256": "e7c6f66d56480b6c4c4b5ff3cecca1de146af9debd5278b5f12bb87f09a1b9e6",
+  "sizeBytes": 12257554,
+  "changelog": "• fix(ci): fix string quotes in workflow release repository variables",
   "forceUpdate": false,
-  "publishedAt": "2026-12-23T13:55:44.527Z"
+  "publishedAt": "2026-12-23T14:11:58.553Z"
 }
