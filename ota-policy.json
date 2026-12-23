@@ -1,6 +1,6 @@
 {
-  "minApkVersionCode": 62,
+  "minApkVersionCode": 78,
   "minApkVersionName": "1.1.1",
-  "updatedAt": "2026-12-22T09:19:26.934Z",
-  "reason": "Runtime native/APK files changed: android/app/src/main/AndroidManifest.xml, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_181944_Brave_6b347cf2.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_182541_Brave_3fb3a956.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_183624_LGD_bb99cbc6.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_185615_LGD_0d2b6697.jpg"
+  "updatedAt": "2026-12-23T13:55:49.516Z",
+  "reason": "Runtime native/APK files changed: android/app/src/main/assets/public/assets/aistudio/Screenshot_20261219_170726_LGD_HUNG_08923327.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261220_171632_Brave_76f2cb68.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_181944_Brave_6b347cf2.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_182541_Brave_3fb3a956.jpg, android/app/src/main/assets/public/assets/aistudio/Screenshot_20261221_183624_LGD_bb99cbc6.jpg"
 }
