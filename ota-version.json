@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261223095242",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223095242/dist.zip",
-  "checksum": "7fc5ec4b1814f8aa2ffabdc4cd4bf0e9b080318dab6c905b197a52972b07958d",
-  "notes": "feat: enhance layout responsiveness and bottom sheet styling",
-  "commitSha": "58f4e2b7da7b5df0ff37a8b33971d62920e48f1e",
-  "publishedAt": "2026-12-23T09:52:42.762Z",
+  "version": "1.1.1+20261223101141",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223101141/dist.zip",
+  "checksum": "aac51abecd06c453563aa2ec2fc8025c878b2d6c5bd9d1b1a001976132903dde",
+  "notes": "fix(ui): improve app update modal interaction and focus handling",
+  "commitSha": "16a530b35b1980f474eec809dfc85789cc7430ec",
+  "publishedAt": "2026-12-23T10:11:41.631Z",
   "minApkVersionCode": 62
 }
