@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1+20261223101141",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223101141/dist.zip",
-  "checksum": "aac51abecd06c453563aa2ec2fc8025c878b2d6c5bd9d1b1a001976132903dde",
-  "notes": "fix(ui): improve app update modal interaction and focus handling",
-  "commitSha": "16a530b35b1980f474eec809dfc85789cc7430ec",
-  "publishedAt": "2026-12-23T10:11:41.631Z",
+  "version": "1.1.1+20261223134043",
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223134043/dist.zip",
+  "checksum": "9b86e864be7186a108f60fbe392fc8614dc7b54c867c18e0302b28a1ae63f8e0",
+  "notes": "feat: portal overlays and refine auto-lock configuration",
+  "commitSha": "6fe5337de5bf0e9e0130af986d0ed45fd80382bf",
+  "publishedAt": "2026-12-23T13:40:43.621Z",
   "minApkVersionCode": 62
 }
