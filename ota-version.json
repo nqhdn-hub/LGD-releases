@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+1",
-  "otaNumber": 1,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-1/dist.zip",
-  "checksum": "ae6a64f72c46ee89576cb59f4eba2c8093ccef65a16a0c4c2b189f079f6e3689",
-  "notes": "feat(notifications): add popover view and geometry calculation for notification center",
-  "commitSha": "4c59e7626dbdbd59d234ced5938efda3a001e8ec",
-  "publishedAt": "2026-12-24T00:52:40.150Z",
+  "version": "1.2.1+2",
+  "otaNumber": 2,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-2/dist.zip",
+  "checksum": "f5873bdfafcbab8bebe3ed9dee39628eb56a9e8fc59b9c53f367596bd82542f2",
+  "notes": "feat(notifications): add snooze feature for makeup notifications and refine session status handling",
+  "commitSha": "15fffcbcbe878469a995baba23f891a791504f17",
+  "publishedAt": "2026-12-24T01:38:44.733Z",
   "minApkVersionCode": 78
 }
