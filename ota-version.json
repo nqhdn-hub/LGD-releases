@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+4",
-  "otaNumber": 4,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-4/dist.zip",
-  "checksum": "c647eeeaa6e8c027b1fa03a2ba8558e45f52bac473d8bc95b42730832d27ae4f",
-  "notes": "feat(schedule): add compact session card view and UI updates",
-  "commitSha": "fa0b1087547c2c5551c3f7c35f16cb69922ef4d9",
-  "publishedAt": "2026-12-24T01:58:28.358Z",
+  "version": "1.2.1+5",
+  "otaNumber": 5,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-5/dist.zip",
+  "checksum": "b41048837769742a1c4cbfe918b8bbc21576cfe2d4eee93f3d4150b6eb670e15",
+  "notes": "refactor(schedule): update schedule navigation and session table props",
+  "commitSha": "83bb6a6efa84817071490c1d08a9905815682c2d",
+  "publishedAt": "2026-12-24T02:15:19.897Z",
   "minApkVersionCode": 78
 }
