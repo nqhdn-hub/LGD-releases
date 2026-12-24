@@ -1,9 +1,10 @@
 {
-  "version": "1.1.1+20261223134043",
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v20261223134043/dist.zip",
-  "checksum": "9b86e864be7186a108f60fbe392fc8614dc7b54c867c18e0302b28a1ae63f8e0",
-  "notes": "feat: portal overlays and refine auto-lock configuration",
-  "commitSha": "6fe5337de5bf0e9e0130af986d0ed45fd80382bf",
-  "publishedAt": "2026-12-23T13:40:43.621Z",
+  "version": "1.2.1+1",
+  "otaNumber": 1,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-1/dist.zip",
+  "checksum": "ae6a64f72c46ee89576cb59f4eba2c8093ccef65a16a0c4c2b189f079f6e3689",
+  "notes": "feat(notifications): add popover view and geometry calculation for notification center",
+  "commitSha": "4c59e7626dbdbd59d234ced5938efda3a001e8ec",
+  "publishedAt": "2026-12-24T00:52:40.150Z",
   "minApkVersionCode": 78
 }
