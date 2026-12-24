@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+5",
-  "otaNumber": 5,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-5/dist.zip",
-  "checksum": "b41048837769742a1c4cbfe918b8bbc21576cfe2d4eee93f3d4150b6eb670e15",
-  "notes": "refactor(schedule): update schedule navigation and session table props",
-  "commitSha": "83bb6a6efa84817071490c1d08a9905815682c2d",
-  "publishedAt": "2026-12-24T02:15:19.897Z",
+  "version": "1.2.1+6",
+  "otaNumber": 6,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-6/dist.zip",
+  "checksum": "b9d5690a5365a3cdafa4149ad94d451e1d59cf827abf1b4565b47292fe417409",
+  "notes": "fix(sessions): restrict marking future sessions as taught",
+  "commitSha": "cf2fd8629979d72caf68e710e270183771b2a0d5",
+  "publishedAt": "2026-12-24T04:04:01.068Z",
   "minApkVersionCode": 78
 }
