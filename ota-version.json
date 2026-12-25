@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+6",
-  "otaNumber": 6,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-6/dist.zip",
-  "checksum": "b9d5690a5365a3cdafa4149ad94d451e1d59cf827abf1b4565b47292fe417409",
-  "notes": "fix(sessions): restrict marking future sessions as taught",
-  "commitSha": "cf2fd8629979d72caf68e710e270183771b2a0d5",
-  "publishedAt": "2026-12-24T04:04:01.068Z",
+  "version": "1.2.1+7",
+  "otaNumber": 7,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-7/dist.zip",
+  "checksum": "0c2f31987e9acb5a5798a0ffefa3f180632478329a2b8813eafda625f7c67164",
+  "notes": "feat(schedule): enhance scheduling actions and excel preview details",
+  "commitSha": "da6e4fe518542eace2cd53fc24b4ddf500ccadf0",
+  "publishedAt": "2026-12-25T15:43:40.231Z",
   "minApkVersionCode": 78
 }
