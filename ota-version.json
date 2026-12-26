@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+9",
-  "otaNumber": 9,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-9/dist.zip",
-  "checksum": "ac3a5e81abeb7551211ed5142ec898f02c544a0d3f5400fa51699f77091538fa",
-  "notes": "refactor: remove brand pill component and add AI Studio screenshot",
-  "commitSha": "0bc957a10ab06bc48cf821b12023ffbd6c895569",
-  "publishedAt": "2026-12-26T05:20:42.396Z",
+  "version": "1.2.1+10",
+  "otaNumber": 10,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-10/dist.zip",
+  "checksum": "2aeffaeeb616f2304ee04d548883bbf6d6037093d9c4ffcbf837de8b97c1e466",
+  "notes": "chore(assets): remove unused AI studio screenshots",
+  "commitSha": "16bdd56e999d1d61992e3be601bf61be5f7419a9",
+  "publishedAt": "2026-12-26T05:24:45.508Z",
   "minApkVersionCode": 78
 }
