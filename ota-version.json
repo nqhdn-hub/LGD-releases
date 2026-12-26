@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+7",
-  "otaNumber": 7,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-7/dist.zip",
-  "checksum": "0c2f31987e9acb5a5798a0ffefa3f180632478329a2b8813eafda625f7c67164",
-  "notes": "feat(schedule): enhance scheduling actions and excel preview details",
-  "commitSha": "da6e4fe518542eace2cd53fc24b4ddf500ccadf0",
-  "publishedAt": "2026-12-25T15:43:40.231Z",
+  "version": "1.2.1+8",
+  "otaNumber": 8,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-8/dist.zip",
+  "checksum": "f3a8fd154c2b55675e71fe893fc09b7fea28a4c537b225cc6466a82b30203fb5",
+  "notes": "refactor(schedule): update color theme to teal and indigo for today and highlights",
+  "commitSha": "50340ef829ddc2c6c879441203fa4d0552290009",
+  "publishedAt": "2026-12-26T03:16:04.549Z",
   "minApkVersionCode": 78
 }
