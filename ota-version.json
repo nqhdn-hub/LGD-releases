@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+11",
-  "otaNumber": 11,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-11/dist.zip",
-  "checksum": "0e9a9229ee7c873762c6fd116e70eebcc5fd0248351ad55f81de020ffb45b52c",
-  "notes": "feat(core): optimize performance, themes, and service worker caching",
-  "commitSha": "1e3115edaee004bd81b7cd8fecc6afe64f06e86a",
-  "publishedAt": "2026-12-27T08:46:11.399Z",
+  "version": "1.2.1+12",
+  "otaNumber": 12,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-12/dist.zip",
+  "checksum": "18d87e69a87d75a959544b3796537ac99c00900e97e4681511fd60d5b6cae32e",
+  "notes": "feat(ui): redesign week view day cell markers and optimize assets",
+  "commitSha": "510c169199a51a260b0f8f562a7f309eb432e5be",
+  "publishedAt": "2026-12-27T12:27:16.893Z",
   "minApkVersionCode": 78
 }
