@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+13",
-  "otaNumber": 13,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-13/dist.zip",
-  "checksum": "d32a14793419d10c069b85d76dd4848dbee9faa636464ce3e3dedbb3e3a6a86b",
-  "notes": "feat(ui): add splash screen and enhance tab switch animations",
-  "commitSha": "45335a7a8c076f210a583d21f373e75d42dff4c2",
-  "publishedAt": "2026-12-28T01:56:03.387Z",
+  "version": "1.2.1+14",
+  "otaNumber": 14,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-14/dist.zip",
+  "checksum": "b2ba7179a01c3990166cbb13fcdee06effabddab92007545b8986039ec6e4d58",
+  "notes": "feat(schedule): add lunar calendar integration and display settings",
+  "commitSha": "693093aa78ee53489554e6e25c2613711c2f6d93",
+  "publishedAt": "2026-12-30T02:06:26.441Z",
   "minApkVersionCode": 78
 }
