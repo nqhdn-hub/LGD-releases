@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1+15",
-  "otaNumber": 15,
-  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-15/dist.zip",
-  "checksum": "934973ece8393218679d64ec2dab3a5cbfe7c6098551942006f483e6011df399",
-  "notes": "feat(schedule): add style sets for lunar calendar layout in ScheduleTab",
-  "commitSha": "6dce80f84b6e9b473cdb2645ebfe48397e8c082d",
-  "publishedAt": "2026-12-30T02:17:31.252Z",
+  "version": "1.2.1+16",
+  "otaNumber": 16,
+  "url": "https://github.com/nqhdn-hub/LGD-releases/releases/download/ota-v1.2.1-16/dist.zip",
+  "checksum": "9e26fe7a3073b4ab2751192015f661c4efcc8005e4bae3e86d7cd9eac720fb5a",
+  "notes": "feat: add Vietnamese holidays integration and display support",
+  "commitSha": "49338b654a3677ee24b002f206ee55887deae05c",
+  "publishedAt": "2027-01-01T06:54:32.685Z",
   "minApkVersionCode": 78
 }
