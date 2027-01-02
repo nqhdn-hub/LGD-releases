@@ -1,11 +1,11 @@
 {
-  "versionCode": 80,
-  "versionName": "1.2.1",
-  "fileName": "LGD-HUNG-v1.2.1.apk",
-  "apkUrl": "https://github.com/nqhdn-hub/LGD-releases/releases/download/v1.2.1/LGD-HUNG-v1.2.1.apk",
-  "sha256": "e7c6f66d56480b6c4c4b5ff3cecca1de146af9debd5278b5f12bb87f09a1b9e6",
-  "sizeBytes": 12257554,
-  "changelog": "• fix(ci): fix string quotes in workflow release repository variables",
+  "versionCode": 98,
+  "versionName": "1.3.0",
+  "fileName": "EduHub-v1.3.0.apk",
+  "apkUrl": "https://github.com/nqhdn-hub/EduHub-releases/releases/download/v1.3.0/EduHub-v1.3.0.apk",
+  "sha256": "61b2832ef871dd73b374a38ed3bea4c9eafaa5f6c0f3e56f033ea6fcc84586a1",
+  "sizeBytes": 12186847,
+  "changelog": "• feat: rebrand application to EduHub and add work events and todos",
   "forceUpdate": false,
-  "publishedAt": "2026-12-23T14:11:58.553Z"
+  "publishedAt": "2027-01-02T10:44:55.440Z"
 }
